@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eternal Luxury Unisex Salon — Vidyavihar West, Mumbai</title>
+  <meta
+    name="description"
+    content="Eternal Luxury Unisex Salon in Vidyavihar West, Mumbai. Precision cuts, dimensional colour, keratin & nano plastia treatments, Korean hair spa, skincare, makeup, nails, and more."
+  />
+
+  <!-- Google Fonts: Playfair Display + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       1. Sticky Navbar
+       ===================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Eternal Luxury Unisex Salon Home">
+        <span class="brand-main">ETERNAL</span>
+        <span class="brand-sub">LUXURY UNISEX SALON</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#transformations" class="nav-link">Transformations</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://wa.me/917039076766?text=Hi%20Eternal%20Luxury%20Unisex%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary nav-cta"
+        >
+          Book Appointment
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-nav-link">Home</a></li>
+      <li><a href="#services" class="mobile-nav-link">Services</a></li>
+      <li><a href="#transformations" class="mobile-nav-link">Transformations</a></li>
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="mobile-drawer-actions">
+      <a
+        href="https://wa.me/917039076766?text=Hi%20Eternal%20Luxury%20Unisex%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary"
+      >
+        Book on WhatsApp <span class="btn-arrow">&rarr;</span>
+      </a>
+      <a href="tel:+917039076766" class="btn btn-outline">
+        Call +91 70390 76766
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===================================================================
+         2. Hero Section (Split Editorial)
+         =================================================================== -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-media">
+        <img
+          src="images/hero-salon.jpg"
+          alt="Stylist gently brushing a client's wavy glossy hair inside Eternal Luxury Unisex Salon"
+          class="hero-image"
+        />
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal is-visible">
+          <span class="eyebrow">Where Confidence Blossoms</span>
+          <h1 class="hero-title">
+            Healthy Hair.<br />
+            Beautiful You.
+            <span class="hero-title-accent">Every Day.</span>
+          </h1>
+          <div class="editorial-rule" aria-hidden="true"></div>
+          <p class="hero-subtitle">
+            Expert care. Personalized treatments. Effortless beauty that lasts.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/917039076766?text=Hi%20Eternal%20Luxury%20Unisex%20Salon%2C%20I%20would%20like%20to%20book%20my%20salon%20experience."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Book Your Experience <span class="btn-arrow">&rarr;</span>
+            </a>
+          </div>
+
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <img src="images/avatar-1.jpg" alt="" class="avatar" />
+              <img src="images/avatar-2.jpg" alt="" class="avatar" />
+              <img src="images/avatar-3.jpg" alt="" class="avatar" />
+            </div>
+            <div class="proof-meta">
+              <span class="proof-heading">Loved by 500+ clients</span>
+              <span class="proof-rating">
+                <span class="stars" aria-label="Rated 4.3 out of 5 stars">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7L12 2z"/></svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7L12 2z"/></svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7L12 2z"/></svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7L12 2z"/></svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7L12 2z"/><path d="M12 2v15l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7L12 2z" fill="currentColor"/></svg>
+                </span>
+                <span>4.3/5</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rotating Circular Terracotta Badge -->
+      <a
+        href="#services"
+        class="hero-badge"
+        aria-label="Explore Eternal Luxury Unisex Salon services"
+      >
+        <svg class="badge-ring" viewBox="0 0 120 120" aria-hidden="true">
+          <defs>
+            <path
+              id="badgeCircle"
+              d="M 60,60 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"
+            />
+          </defs>
+          <text>
+            <textPath href="#badgeCircle" startOffset="0%">
+              HEALTHY HAIR &bull; CONFIDENCE &bull; SELF CARE &bull;&nbsp;
+            </textPath>
+          </text>
+        </svg>
+        <span class="badge-center" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+        </span>
+      </a>
+    </section>
+
+    <!-- ===================================================================
+         3. 4-Column Feature Strip
+         =================================================================== -->
+    <section class="features-strip" aria-label="Salon Highlights">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-item reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </div>
+            <h2 class="feature-title">Premium Products</h2>
+            <p class="feature-desc">
+              We use carefully curated, salon-grade formulas for lasting shine and hair health.
+            </p>
+          </div>
+
+          <div class="feature-item reveal reveal-delay-1">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z" />
+                <path d="M19 3v3" />
+                <path d="M20.5 4.5h-3" />
+              </svg>
+            </div>
+            <h2 class="feature-title">Expert Stylists</h2>
+            <p class="feature-desc">
+              Highly trained unisex professionals passionate about precision and effortless style.
+            </p>
+          </div>
+
+          <div class="feature-item reveal reveal-delay-2">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <h2 class="feature-title">Personalized Care</h2>
+            <p class="feature-desc">
+              Custom consultations and treatments tailored to your hair goals and lifestyle.
+            </p>
+          </div>
+
+          <div class="feature-item reveal reveal-delay-3">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+                <path d="m9 16 2 2 4-4" />
+              </svg>
+            </div>
+            <h2 class="feature-title">Easy Booking</h2>
+            <p class="feature-desc">
+              Reserve your visit in seconds via WhatsApp or a direct call to our studio.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. Our Services Section
+         =================================================================== -->
+    <section class="services-section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="services-layout">
+          <div class="services-intro reveal">
+            <span class="eyebrow">Our Services</span>
+            <h2 class="section-title" id="services-heading">
+              Luxury Care<br />For Every You
+            </h2>
+            <div class="editorial-rule" aria-hidden="true"></div>
+            <p class="section-desc">
+              From precision cuts to transformative colour and restorative rituals, we bring out the very best in your hair and confidence.
+            </p>
+            <button
+              type="button"
+              class="text-link"
+              data-open-services="cut-styling"
+            >
+              View All Services <span class="btn-arrow">&rarr;</span>
+            </button>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal reveal-delay-1">
+              <div class="service-arch">
+                <img
+                  src="images/service-cut.jpg"
+                  alt="Cut and styling services — layered haircuts and men's grooming"
+                  class="service-img"
+                />
+              </div>
+              <div class="service-body">
+                <h3 class="service-title">Cut &amp; Styling</h3>
+                <p class="service-desc">
+                  Haircuts, styling &amp; men&rsquo;s grooming crafted to flatter every feature.
+                </p>
+                <button
+                  type="button"
+                  class="card-link"
+                  data-open-services="cut-styling"
+                >
+                  Learn More <span class="btn-arrow">&rarr;</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="service-card reveal reveal-delay-2">
+              <div class="service-arch">
+                <img
+                  src="images/service-colour.jpg"
+                  alt="Colour and correction — global hair colour and highlights"
+                  class="service-img"
+                />
+              </div>
+              <div class="service-body">
+                <h3 class="service-title">Colour &amp; Correction</h3>
+                <p class="service-desc">
+                  Global hair colour, highlights &amp; colour correction with luminous shine.
+                </p>
+                <button
+                  type="button"
+                  class="card-link"
+                  data-open-services="colour-correction"
+                >
+                  Learn More <span class="btn-arrow">&rarr;</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="service-card reveal reveal-delay-3">
+              <div class="service-arch">
+                <img
+                  src="images/service-treatments.jpg"
+                  alt="Hair treatments — keratin, protein, nano plastia and Korean hair spa"
+                  class="service-img"
+                />
+              </div>
+              <div class="service-body">
+                <h3 class="service-title">Hair Treatments</h3>
+                <p class="service-desc">
+                  Keratin, protein, nano plastia &amp; Korean hair spa rituals for healthy hair.
+                </p>
+                <button
+                  type="button"
+                  class="card-link"
+                  data-open-services="hair-treatments"
+                >
+                  Learn More <span class="btn-arrow">&rarr;</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="service-card reveal reveal-delay-4">
+              <div class="service-arch">
+                <img
+                  src="images/service-beauty.jpg"
+                  alt="Beauty and more — trichoscopy, skincare, makeup, nails and tattoos"
+                  class="service-img"
+                />
+              </div>
+              <div class="service-body">
+                <h3 class="service-title">Beauty &amp; More</h3>
+                <p class="service-desc">
+                  Trichoscopy, skincare, makeup, nails &amp; tattoos under one serene roof.
+                </p>
+                <button
+                  type="button"
+                  class="card-link"
+                  data-open-services="beauty-more"
+                >
+                  Learn More <span class="btn-arrow">&rarr;</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. NEW — Before & After Comparison Section (Interactive Slider)
+         =================================================================== -->
+    <section
+      class="transformations-section"
+      id="transformations"
+      aria-labelledby="transformations-heading"
+    >
+      <!-- Subtle Botanical Watermarks -->
+      <svg class="transformations-watermark" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+        <path d="M40 190 C60 120, 100 60, 170 20" />
+        <path d="M62 145 C30 130, 22 105, 50 92 C66 110, 68 130, 62 145Z" />
+        <path d="M90 105 C56 86, 54 60, 82 52 C96 72, 98 92, 90 105Z" />
+        <path d="M118 72 C128 38, 154 28, 168 48 C150 68, 132 74, 118 72Z" />
+        <path d="M92 112 C126 98, 152 108, 148 132 C126 132, 104 124, 92 112Z" />
+      </svg>
+      <svg class="transformations-watermark-right" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+        <path d="M40 190 C60 120, 100 60, 170 20" />
+        <path d="M62 145 C30 130, 22 105, 50 92 C66 110, 68 130, 62 145Z" />
+        <path d="M90 105 C56 86, 54 60, 82 52 C96 72, 98 92, 90 105Z" />
+        <path d="M118 72 C128 38, 154 28, 168 48 C150 68, 132 74, 118 72Z" />
+      </svg>
+
+      <div class="container">
+        <div class="transformations-header reveal">
+          <span class="eyebrow">Real Transformations</span>
+          <h2 class="section-title" id="transformations-heading">
+            See The Difference
+          </h2>
+          <div class="editorial-rule editorial-rule--center" aria-hidden="true"></div>
+          <p class="section-desc">
+            Drag the slider across to compare frizzy, dull strands with a smooth, luminous salon finish designed to last.
+          </p>
+        </div>
+
+        <div class="compare-card reveal reveal-delay-1">
+          <div
+            class="ba-slider"
+            id="baSlider"
+            aria-label="Before and after hair transformation comparison slider"
+          >
+            <!-- AFTER Image (Base Layer) -->
+            <img
+              src="images/transform-after.jpg"
+              alt="After Nano Plastia and Global Colour transformation: silky, glossy, smooth hair"
+              class="ba-image"
+            />
+
+            <!-- BEFORE Image (Clipped Top Layer) -->
+            <div class="ba-before-layer">
+              <img
+                src="images/transform-before.jpg"
+                alt="Before treatment: dull, frizzy, uneven-toned hair"
+                class="ba-image"
+              />
+            </div>
+
+            <!-- Subtle Pill Labels -->
+            <span class="ba-label ba-label--before">Before</span>
+            <span class="ba-label ba-label--after">After</span>
+
+            <!-- Divider Line -->
+            <div class="ba-divider" aria-hidden="true"></div>
+
+            <!-- Interactive Handle -->
+            <button
+              type="button"
+              class="ba-handle"
+              role="slider"
+              aria-label="Drag left or right to compare before and after"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="50"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 3 12 9 6" />
+                <polyline points="15 6 21 12 15 18" />
+              </svg>
+            </button>
+
+            <span class="ba-hint" aria-hidden="true">&larr; Drag to compare &rarr;</span>
+          </div>
+
+          <div class="compare-footer">
+            <div class="compare-caption">
+              <span class="compare-caption-title">
+                Nano Plastia &amp; Global Colour Transformation
+              </span>
+              <div class="compare-tags">
+                <span class="compare-tag">Frizz Control</span>
+                <span class="compare-tag">Mirror Shine</span>
+                <span class="compare-tag">Rich Caramel Tone</span>
+              </div>
+            </div>
+
+            <a
+              href="https://wa.me/917039076766?text=Hi%20Eternal%20Luxury%20Unisex%20Salon%2C%20I%20would%20like%20to%20book%20a%20Nano%20Plastia%20%26%20Global%20Colour%20consultation."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+            >
+              Book This Transformation <span class="btn-arrow">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. Brand Story Banner (Terracotta + Arched Photo)
+         =================================================================== -->
+    <section class="story-banner" id="about" aria-labelledby="story-heading">
+      <div class="story-grid">
+        <div class="story-content reveal">
+          <span class="eyebrow eyebrow-light">More Than A Salon</span>
+          <h2 class="story-title" id="story-heading">
+            It&rsquo;s Your Time.<br />
+            It&rsquo;s Your Glow.
+          </h2>
+          <p class="story-desc">
+            At Eternal Luxury Unisex Salon in Vidyavihar West, we create more than beautiful hair—we craft calm moments of self-care, diagnostic precision, and confidence that stay with you long after you leave the chair.
+          </p>
+          <button
+            type="button"
+            class="btn btn-cream"
+            data-open-story
+          >
+            Our Story <span class="btn-arrow">&rarr;</span>
+          </button>
+        </div>
+
+        <div class="story-media">
+          <div class="story-arch-frame">
+            <img
+              src="images/story-detail.jpg"
+              alt="Warm minimalist salon interior vignette with terracotta vase, eucalyptus branches, and glowing amber candle"
+              class="story-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. Bottom CTA Section (Oval Photo + Copy)
+         =================================================================== -->
+    <section class="cta-section" aria-labelledby="cta-heading">
+      <svg class="cta-watermark" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+        <path d="M160 190 C130 120, 90 70, 20 20" />
+        <path d="M138 148 C170 132, 178 104, 150 92 C134 112, 132 132, 138 148Z" />
+        <path d="M108 108 C142 90, 146 62, 118 52 C102 72, 100 94, 108 108Z" />
+        <path d="M80 74 C70 40, 44 28, 30 48 C48 68, 66 76, 80 74Z" />
+        <path d="M106 114 C72 100, 46 110, 50 136 C74 134, 96 126, 106 114Z" />
+      </svg>
+
+      <div class="container">
+        <div class="cta-grid">
+          <div class="cta-media reveal">
+            <div class="cta-oval">
+              <img
+                src="images/cta-interior.jpg"
+                alt="Sunlit interior of Eternal Luxury Unisex Salon with arched mirrors and warm beige chairs"
+                class="cta-img"
+              />
+            </div>
+          </div>
+
+          <div class="cta-content reveal reveal-delay-1">
+            <h2 class="cta-title" id="cta-heading">
+              Ready for<br />Your Best Hair?
+            </h2>
+            <p class="cta-desc">
+              Book your appointment today at our Vidyavihar West studio and let&rsquo;s create your next hair moment.
+            </p>
+            <div class="cta-actions">
+              <a
+                href="https://wa.me/917039076766?text=Hi%20Eternal%20Luxury%20Unisex%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                Book Appointment <span class="btn-arrow">&rarr;</span>
+              </a>
+              <a href="tel:+917039076766" class="cta-phone-link">
+                Call +91 70390 76766
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       8. Footer (Terracotta)
+       ===================================================================== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div>
+          <a href="#home" class="brand brand--light" aria-label="Eternal Luxury Unisex Salon">
+            <span class="brand-main">ETERNAL</span>
+            <span class="brand-sub">LUXURY UNISEX SALON</span>
+          </a>
+          <p class="footer-tagline">
+            Where timeless beauty meets modern self-care in the heart of Vidyavihar West, Mumbai.
+          </p>
+          <div class="social-row">
+            <a
+              href="https://www.instagram.com/eternal.luxury.unisex.salon/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn"
+              aria-label="Follow Eternal Luxury Unisex Salon on Instagram"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a
+              href="https://wa.me/917039076766?text=Hi%20Eternal%20Luxury%20Unisex%20Salon%2C%20I%20would%20like%20to%20enquire%20about%20your%20services."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn"
+              aria-label="Chat with Eternal Luxury Unisex Salon on WhatsApp"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-list">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#services" class="footer-link">Services</a></li>
+            <li><a href="#transformations" class="footer-link">Transformations</a></li>
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services / Info -->
+        <div>
+          <h3 class="footer-heading">Services</h3>
+          <ul class="footer-list">
+            <li>
+              <button type="button" class="footer-link" data-open-services="cut-styling">
+                Cut &amp; Styling
+              </button>
+            </li>
+            <li>
+              <button type="button" class="footer-link" data-open-services="colour-correction">
+                Colour &amp; Correction
+              </button>
+            </li>
+            <li>
+              <button type="button" class="footer-link" data-open-services="hair-treatments">
+                Hair Treatments
+              </button>
+            </li>
+            <li>
+              <button type="button" class="footer-link" data-open-services="beauty-more">
+                Beauty &amp; More
+              </button>
+            </li>
+            <li>
+              <a
+                href="https://wa.me/917039076766?text=Hi%20Eternal%20Luxury%20Unisex%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link"
+              >
+                Book Appointment
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div>
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="contact-list">
+            <li class="contact-item">
+              <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <a href="tel:+917039076766">+91 70390 76766</a>
+            </li>
+            <li class="contact-item">
+              <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              <a
+                href="https://wa.me/917039076766?text=Hi%20Eternal%20Luxury%20Unisex%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp Booking
+              </a>
+            </li>
+            <li class="contact-item">
+              <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>
+                Skyline Oasis, Shop No. 8, C Wing Building, 3 Premier Road, Near D-Mart, Vidyavihar West, Mumbai, Maharashtra 400086
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Eternal Luxury Unisex Salon. All rights reserved.</span>
+        <span class="footer-bottom-note">Vidyavihar West, Mumbai</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       Services Menu Modal
+       ===================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="servicesModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="servicesModalTitle"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close services menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <span class="eyebrow">Service Menu</span>
+      <h2 class="modal-title" id="servicesModalTitle">Curated Salon Care</h2>
+      <p class="modal-intro" id="serviceMenuIntro">
+        Explore our unisex hair, colour, treatment, and beauty offerings.
+      </p>
+
+      <div class="modal-tabs" role="tablist" aria-label="Service categories">
+        <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-category="cut-styling">
+          Cut &amp; Styling
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="colour-correction">
+          Colour &amp; Correction
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="hair-treatments">
+          Hair Treatments
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="beauty-more">
+          Beauty &amp; More
+        </button>
+      </div>
+
+      <div class="service-menu-list" id="serviceMenuList"></div>
+
+      <div class="modal-footer-actions">
+        <a
+          href="https://wa.me/917039076766"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+          id="serviceBookBtn"
+        >
+          Book on WhatsApp <span class="btn-arrow">&rarr;</span>
+        </a>
+        <a href="tel:+917039076766" class="btn btn-outline">
+          Call +91 70390 76766
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       Our Story Modal
+       ===================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="storyModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="storyModalTitle"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close our story dialog">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <span class="eyebrow">Our Story</span>
+      <h2 class="modal-title" id="storyModalTitle">Eternal Luxury Unisex Salon</h2>
+      <p class="modal-intro">
+        Nestled at Skyline Oasis near D-Mart in Vidyavihar West, Mumbai, Eternal Luxury Unisex Salon was envisioned as a warm, unhurried sanctuary where every guest—women and men alike—receives thoughtful consultation, modern technique, and genuine hospitality.
+      </p>
+      <p class="section-desc">
+        From diagnostic trichoscopy and calming Korean hair spa rituals to precision cuts, colour correction, nano plastia smoothing, skincare, bridal makeup, nails, and fine-line tattoos, every detail is tailored to bring out your natural glow.
+      </p>
+
+      <div class="story-highlights">
+        <div class="story-stat">
+          <div class="story-stat-value">500+</div>
+          <div class="story-stat-label">Happy Clients</div>
+        </div>
+        <div class="story-stat">
+          <div class="story-stat-value">4.3/5</div>
+          <div class="story-stat-label">Client Rating</div>
+        </div>
+        <div class="story-stat">
+          <div class="story-stat-value">Unisex</div>
+          <div class="story-stat-label">Hair &amp; Beauty Studio</div>
+        </div>
+      </div>
+
+      <div class="modal-footer-actions">
+        <a
+          href="https://wa.me/917039076766?text=Hi%20Eternal%20Luxury%20Unisex%20Salon%2C%20I%20would%20like%20to%20book%20a%20visit."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          Visit Us Today <span class="btn-arrow">&rarr;</span>
+        </a>
+        <a
+          href="https://www.instagram.com/eternal.luxury.unisex.salon/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline"
+        >
+          Instagram <span class="btn-arrow">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
